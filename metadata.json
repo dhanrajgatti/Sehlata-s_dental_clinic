@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Snehalata's Dental Clinic & Implant Centre",
+  "description": "Professional, gentle, and ethical dental care and implant services. Book appointments, test symptoms with our Gemini AI Oral Health Guide, and manage consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
